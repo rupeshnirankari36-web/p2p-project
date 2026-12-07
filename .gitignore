@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Build output
+dashboard/dist/
+
+# Runtime binaries
+runtime/
+
+# Generated P2P data / state
+P2P-Me/
+virtual-lab/auto/
+virtual-lab/logs/
+virtual-lab/tracker/state.json
+workspace/
+*.log
+*.tmp
+
+# Freebuff desktop metadata
+.freebuff/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Generated relay demo chunks
+relay-demo/chunks/
+
+# Generated virtual lab state
+virtual-lab/
+
+# Binaries
+*.exe

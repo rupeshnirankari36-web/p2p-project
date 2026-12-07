@@ -1,0 +1,32 @@
+{
+  "name": "p2p-swarm-engine-v4",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Intelligent P2P LAN File Streaming & De-duplication Engine (v4.0 - Ultimate Lab & Virtual Simulator Edition)",
+  "main": "tracker/server.js",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node scripts/virtual-swarm.js",
+    "tracker": "node tracker/server.js --mode physical",
+    "tracker:virtual": "node tracker/server.js --mode virtual",
+    "peer": "node peer/daemon.js --mode physical",
+    "virtual-lab": "node scripts/virtual-swarm.js",
+    "datasets": "node scripts/make-datasets.js",
+    "benchmark": "node scripts/benchmark-runner.js",
+    "physical-smoke": "node scripts/physical-smoke.js",
+    "physical-smoke:relay": "node scripts/physical-smoke.js --relay-only",
+    "build:dashboard": "npm --prefix dashboard install && npm --prefix dashboard run build",
+    "test": "node --test --test-concurrency=1 \"tests/unit/*.test.js\" \"tests/integration/*.test.js\"",
+    "test:unit": "node --test --test-concurrency=1 \"tests/unit/*.test.js\"",
+    "test:integration": "node --test --test-concurrency=1 \"tests/integration/*.test.js\""
+  },
+  "dependencies": {
+    "bonjour-service": "^1.2.1",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5",
+    "systeminformation": "^5.22.11"
+  }
+}

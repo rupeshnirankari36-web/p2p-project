@@ -1,0 +1,39 @@
+{
+  "protoVersion": "4.0.0",
+  "mode": "physical",
+  "tracker": {
+    "port": 4000,
+    "host": "0.0.0.0",
+    "stateFile": "./workspace/tracker/state.json",
+    "pin": null
+  },
+  "peer": {
+    "portBase": 5001,
+    "trackerUrl": null,
+    "pin": null,
+    "sandbox": "./workspace/peer",
+    "name": null
+  },
+  "virtualLab": {
+    "nodes": 5,
+    "datasetMb": 32,
+    "supervisorPort": 4100,
+    "root": "./virtual-lab",
+    "autoShare": true,
+    "openBrowser": false
+  },
+  "dashboard": {
+    "dist": "./dashboard/dist",
+    "devPort": 3001
+  },
+  "fastcdc": {
+    "min": 262144,
+    "avg": 1048576,
+    "max": 4194304
+  },
+  "scheduler": {
+    "workers": 4,
+    "stallMs": 2000,
+    "directTimeoutMs": 1500
+  }
+}
